@@ -1,0 +1,13 @@
+# Compiled binary
+EncoderDecoder
+
+# gnuplot temp files generated at runtime
+digital_signal.dat
+plot_digital_signal.gp
+
+# Editor/IDE
+.vscode/
+
+# Object files and PDFs
+*.o
+*.pdf
